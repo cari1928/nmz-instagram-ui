@@ -4,6 +4,7 @@ import PublicOnly from './auth/PublicOnly'
 import RequireAuth from './auth/RequireAuth'
 import Layout from './components/Layout'
 import FeedPage from './pages/FeedPage'
+import FollowListPage from './pages/FollowListPage'
 import LoginPage from './pages/LoginPage'
 import NewPostPage from './pages/NewPostPage'
 import NotFoundPage from './pages/NotFoundPage'
@@ -24,6 +25,8 @@ export default function App() {
               <Route path="/" element={<FeedPage />} />
               <Route path="/new" element={<NewPostPage />} />
               <Route path="/users/:userId" element={<ProfilePage />} />
+              <Route path="/users/:userId/followers" element={<FollowListPage kind="followers" />} />
+              <Route path="/users/:userId/following" element={<FollowListPage kind="following" />} />
             </Route>
           </Route>
           <Route path="*" element={<NotFoundPage />} />
