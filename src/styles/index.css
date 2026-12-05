@@ -160,6 +160,26 @@ button:disabled {
 
 .profile-posts {
   min-height: 2rem;
+  margin-top: 1.5rem;
+}
+
+.post-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.75rem;
+  margin: 0 0 1rem;
+  padding: 0;
+  list-style: none;
+}
+
+.post-grid .post-image {
+  aspect-ratio: 1;
+  object-fit: cover;
+  margin: 0;
+}
+
+.post-grid .caption {
+  font-size: 0.875rem;
 }
 
 .edit-profile {
@@ -199,4 +219,46 @@ button:disabled {
 
 .user-entry:hover {
   text-decoration: underline;
+}
+
+.preview {
+  display: block;
+  max-width: 100%;
+  max-height: 320px;
+  margin-bottom: 1rem;
+  border-radius: 4px;
+}
+
+.page-title {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.notice {
+  padding: 0.5rem 0.75rem;
+  background: #e8f5e9;
+  border-radius: 4px;
+}
+
+.post-card {
+  margin-bottom: 1.5rem;
+  padding: 0.75rem;
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+}
+
+.post-image {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin: 0.5rem 0;
+  border-radius: 2px;
+}
+
+.caption {
+  margin: 0.25rem 0;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
 }

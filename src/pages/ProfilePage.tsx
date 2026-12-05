@@ -6,6 +6,7 @@ import type { MyProfile, UserProfile } from '../api/types'
 import { useAuth } from '../auth/useAuth'
 import Avatar from '../components/Avatar'
 import FollowButton from '../components/FollowButton'
+import ProfilePosts from '../components/ProfilePosts'
 import EditProfileForm from './EditProfileForm'
 
 type LoadState =
@@ -99,8 +100,9 @@ function ProfileContent({ userId }: { userId: string }) {
           </button>
         ))}
 
-      {/* Posts list: ticket-9-3 */}
-      <div className="profile-posts" />
+      <div className="profile-posts">
+        <ProfilePosts userId={userId} />
+      </div>
     </section>
   )
 }

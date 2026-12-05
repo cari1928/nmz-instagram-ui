@@ -64,3 +64,23 @@ export interface UserPage {
   users: AuthorSummary[]
   nextCursor: string | null
 }
+
+/** Response of POST /v1/media/uploads. */
+export interface CreateUploadResponse {
+  uploadId: string
+  uploadUrl: string
+  expiresAt: string
+}
+
+/** Response of POST /v1/media/uploads/{uploadId}/complete. */
+export interface CompleteUploadResponse {
+  mediaId: string
+  status: string
+}
+
+/** Response of POST /v1/posts. */
+export interface CreatePostResponse {
+  postId: string
+  status: string
+  createdAt: string
+}
