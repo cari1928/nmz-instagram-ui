@@ -45,3 +45,7 @@ body {
   margin: 0 auto;
   padding: 1.5rem;
 }
+
+.error {
+  color: #b00020;
+}
